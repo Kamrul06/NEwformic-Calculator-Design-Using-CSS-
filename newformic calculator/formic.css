@@ -1,0 +1,232 @@
+body {
+    background-color: #e0e0e0;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+ 
+.calculator-body {
+    width: 340px;
+    padding: 25px;
+    border-radius: 30px;
+    
+    box-shadow: 20px 20px 60px #bebebe, 
+                -20px -20px 60px #ffffff;
+}
+ 
+.display {
+    width: 100%;
+    height: 90px;
+    border: none;
+    background: #e0e0e0;
+    border-radius: 15px;
+    font-size: 3em;
+    text-align: right;
+    padding: 0 15px;
+    margin-bottom: 25px;
+    color: #333;
+     
+    box-shadow: inset 5px 5px 10px #bebebe, 
+                inset -5px -5px 10px #ffffff;
+}
+ 
+.buttons-grid {
+    display: grid;
+    /* ৪ কলামের বিন্যাস */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+/* ৫. বাটন স্টাইল */
+.btn {
+    height: 70px;
+    border: none;
+    border-radius: 20px;
+    background: #e0e0e0;
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    /* সাধারণ বাটন শ্যাডো */
+    box-shadow: 6px 6px 12px #bebebe, 
+                -6px -6px 12px #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+/* ৬. বাটন ক্লিক (প্রেস) এফেক্ট */
+.btn:active {
+    /* ক্লিক করার সময় শ্যাডো পাল্টে ইনসেট এফেক্ট তৈরি করা */
+    box-shadow: inset 4px 4px 8px #bebebe, 
+                inset -4px -4px 8px #ffffff;
+    font-size: 1.45em; /* কিছুটা ছোট দেখাবে */
+}
+/* ৭. বিশেষ বাটন স্টাইল */
+/* প্রথম কলামের বাটনগুলো (AC, +/-, %) */
+.clear-btn, .operator-btn:not(.primary-op) {
+    color: #333;
+    font-weight: normal;
+}
+/* প্রধান অপারেটর বাটন (/, *, -, +, 😊 */
+.primary-op {
+    background: #ff5e3a; /* উজ্জ্বল অ্যাকসেন্ট কালার */
+    color: white;
+    /* অ্যাকসেন্ট কালারের জন্য কাস্টম শ্যাডো */
+    box-shadow: 6px 6px 12px #e05232, 
+                -6px -6px 12px #ff6a48;
+}
+.primary-op:active {
+    box-shadow: inset 4px 4px 8px #d44d2d, 
+                inset -4px -4px 8px #ff7350;
+}
+/* 0 বাটন দুটি কলাম জুড়ে থাকবে */
+.zero-btn {
+    grid-column: span 2;
+}
+/* equal বাটন (শেষের কলামে) */
+.equal-btn {
+    grid-column: span 1;
+}
+/* এই ডিজাইনে .dot-btn শেষ কলামটি দখল করবে */
+.dot-btn {
+    grid-column: span 1;
+}
+/* ১. পেজের প্রাথমিক সেটআপ */
+body {
+    background-color: #f0f5f9; /* নতুন সফট ব্লু-গ্রে ব্যাকগ্রাউন্ড */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+/* ২. ক্যালকুলেটর বডি (মূল কনটেইনার) */
+.calculator-body {
+    width: 340px;
+    padding: 25px;
+    border-radius: 30px;
+    background-color: #f0f5f9; /* নতুন ব্যাকগ্রাউন্ডের সাথে মিলিয়ে দেওয়া */
+    /* নতুন শ্যাডো কোড */
+    box-shadow: 20px 20px 60px #cbd3db, 
+                -20px -20px 60px #ffffff;
+}
+/* ৩. ডিসপ্লে স্টাইল */
+.display {
+    /* ... অন্যান্য স্টাইল ... */
+    background: #f0f5f9; /* নতুন ব্যাকগ্রাউন্ডের সাথে মিলিয়ে দেওয়া */
+    /* ডিসপ্লে-এর জন্য নতুন ইনসেট শ্যাডো */
+    box-shadow: inset 5px 5px 10px #cbd3db, 
+                inset -5px -5px 10px #ffffff;
+}
+/* ৫. বাটন স্টাইল */
+.btn {
+    /* ... অন্যান্য স্টাইল ... */
+    background: #f0f5f9; /* নতুন ব্যাকগ্রাউন্ডের সাথে মিলিয়ে দেওয়া */
+    /* সাধারণ বাটন শ্যাডো */
+    box-shadow: 6px 6px 12px #cbd3db, 
+                -6px -6px 12px #ffffff;
+}
+.btn:active {
+    /* ক্লিক করার সময় নতুন ইনসেট এফেক্ট */
+    box-shadow: inset 4px 4px 8px #cbd3db, 
+                inset -4px -4px 8px #ffffff;
+}
+/* ৬. প্রধান অপারেটর বাটন (হাইলাইট কালার পরিবর্তন) */
+.primary-op {
+    background: #3498db; /* আধুনিক নীল হাইলাইট */
+    color: white;
+    /* অ্যাকসেন্ট কালারের জন্য কাস্টম শ্যাডো */
+    box-shadow: 6px 6px 12px #2d86c2, 
+                -6px -6px 12px #3fadf4;
+}
+.primary-op:active {
+    box-shadow: inset 4px 4px 8px #2a7cad, 
+                inset -4px -4px 8px #44b8ff;
+}
+/* ১. পেজের প্রাথমিক সেটআপ */
+body {
+    background-color: #fcf0f4; /* সফট পিঙ্ক ব্যাকগ্রাউন্ড */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+/* ২. ক্যালকুলেটর বডি (মূল কনটেইনার) */
+.calculator-body {
+    width: 340px;
+    padding: 25px;
+    border-radius: 30px;
+    background-color: #fcf0f4; 
+    /* নিওমরফিক শ্যাডো: পিঙ্ক টোনের ছায়া */
+    box-shadow: 20px 20px 60px #d8c6cc, 
+                -20px -20px 60px #ffffff;
+}
+/* ৩. ডিসপ্লে স্টাইল */
+.display {
+    width: 100%;
+    height: 90px;
+    border: none;
+    background: #fcf0f4; /* পিঙ্ক ব্যাকগ্রাউন্ডের সাথে মিলিয়ে দেওয়া */
+    border-radius: 15px;
+    font-size: 3em;
+    text-align: right;
+    padding: 0 15px;
+    margin-bottom: 25px;
+    color: #333;
+    /* ডিসপ্লে-এর জন্য নেওমরফিক ইনসেট শ্যাডো */
+    box-shadow: inset 5px 5px 10px #d8c6cc, 
+                inset -5px -5px 10px #ffffff;
+}
+/* ৪. বাটন গ্রিড বিন্যাস (অপরিবর্তিত) */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+/* ৫. বাটন স্টাইল */
+.btn {
+    height: 70px;
+    border: none;
+    border-radius: 20px;
+    background: #fcf0f4; /* বাটনও সফট পিঙ্ক */
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    /* সাধারণ বাটন শ্যাডো */
+    box-shadow: 6px 6px 12px #d8c6cc, 
+                -6px -6px 12px #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+/* ৬. বাটন ক্লিক (প্রেস) এফেক্ট */
+.btn:active {
+    /* ক্লিক করার সময় ইনসেট এফেক্ট */
+    box-shadow: inset 4px 4px 8px #d8c6cc, 
+                inset -4px -4px 8px #ffffff;
+    font-size: 1.45em;
+}
+/* ৭. প্রধান অপারেটর বাটন (হাইলাইট কালার পরিবর্তন) */
+.primary-op {
+    background: #ff69b4; /* হট পিঙ্ক হাইলাইট */
+    color: white;
+    /* অ্যাকসেন্ট কালারের জন্য কাস্টম শ্যাডো */
+    box-shadow: 6px 6px 12px #e35a9f, 
+                -6px -6px 12px #ff7ac9;
+}
+.primary-op:active {
+    box-shadow: inset 4px 4px 8px #cc4f8f, 
+                inset -4px -4px 8px #ff87d9;
+}
+/* 0 বাটন ও অন্যান্য (অপরিবর্তিত) */
+.zero-btn {
+    grid-column: span 2;
+}
+.equal-btn {
+    grid-column: span 1;
+}
+.dot-btn {
+    grid-column: span 1;
+}
